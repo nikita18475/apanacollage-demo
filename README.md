@@ -1,4 +1,4 @@
 # apanacollage-demo
 this is first respository
 <br>
-Author-shardha khapara
+Author-shardha (apana collage)
